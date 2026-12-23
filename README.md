@@ -5,7 +5,7 @@ published to GitHub Pages. **Everything can be done in the browser. No local set
 
 ## Hosted site
 
-Landing page with view/download buttons for every PDF: **https://itskrsna.github.io/resume/**
+Landing page with view/download buttons for every PDF: **https://quiet-daemon.github.io/resume/**
 
 It is generated from `site/index.html` (edit it in the browser like any other file) and
 deployed to the `gh-pages` branch together with the PDFs.
@@ -16,8 +16,8 @@ Replace the path if the Pages URL differs: Settings > Pages shows the actual add
 
 | File | Link |
 | --- | --- |
-| Resume (cloud profile, default) | https://itskrsna.github.io/resume/krishnakishore.pdf |
-| Cover letter (cloud template) | https://itskrsna.github.io/resume/cover-letter-cloud.pdf |
+| Resume (cloud profile, default) | https://quiet-daemon.github.io/resume/krishnakishore.pdf |
+| Cover letter (cloud template) | https://quiet-daemon.github.io/resume/cover-letter-cloud.pdf |
 
 The **AI profile** (`krishnakishore-ai.pdf`, `cover-letter-ai.pdf`, includes the freelance role and
 GenAI content) is built on every run but **not published**. Download it from the run's
