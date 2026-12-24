@@ -93,13 +93,13 @@ jobs:
 
       - name: Upload tailored cover letter
         if: github.event_name == 'workflow_dispatch' && inputs.company != ''
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tailored-cover-letter
           path: resume/cover-letter-custom.pdf
           if-no-files-found: error
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: pdfs
           path: |
