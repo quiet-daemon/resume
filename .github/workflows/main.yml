@@ -40,7 +40,7 @@ jobs:
       # Every file listed here is compiled; a LaTeX error fails the job
       # (nothing is deployed), so a broken edit can never replace the live PDFs.
       - name: Compile resumes and cover letters
-        uses: xu-cheng/latex-action@v3
+        uses: xu-cheng/latex-action@v4
         with:
           working_directory: resume
           root_file: |
@@ -85,7 +85,7 @@ jobs:
 
       - name: Compile tailored cover letter
         if: github.event_name == 'workflow_dispatch' && inputs.company != ''
-        uses: xu-cheng/latex-action@v3
+        uses: xu-cheng/latex-action@v4
         with:
           working_directory: resume
           root_file: cover-letter-custom.tex
